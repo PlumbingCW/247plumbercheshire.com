@@ -212,3 +212,6 @@ footer .flogo img{height:44px;width:auto}
 @media(min-width:769px){.float-call{display:flex}}
 .after{margin-top:1.4rem}
 .sh+p+.areas{margin-top:1.2rem}
+
+/* Mobile menu trigger keyboard focus. */
+#hamburger[data-menu-2a]:focus-visible{outline:2px solid #251f21;outline-offset:2px}
